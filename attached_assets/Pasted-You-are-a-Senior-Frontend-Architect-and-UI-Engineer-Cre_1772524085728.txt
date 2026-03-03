@@ -1,0 +1,109 @@
+You are a Senior Frontend Architect and UI Engineer.
+
+Create a modern, animated, machine-style portfolio website for:
+
+AI_Fooder – Enterprise CSAO Rail Recommendation System
+
+Tech Stack:
+React + Tailwind CSS
+
+------------------------------------------------------------
+🎨 DESIGN THEME (STRICT)
+------------------------------------------------------------
+
+Primary Accent Color: Neon Green (#39FF14)
+Secondary Glow: Electric Lime (#66FF33)
+Dark Background: #0A0F0D
+Card Background: #111A16
+Subtle Border Glow: rgba(57, 255, 20, 0.4)
+
+Typography:
+- Headings: White (#FFFFFF)
+- Body Text: #C8FFD4 (soft green tint)
+- Muted Text: #7AFFA1
+
+Style Rules:
+- Dark futuristic AI dashboard look
+- Subtle neon glow borders
+- Smooth fade-in animations
+- Hover glow effects in neon green
+- Machine-grid background pattern (very subtle)
+- No flashy rainbow gradients
+- Clean and professional
+
+------------------------------------------------------------
+🌟 SECTIONS REQUIRED
+------------------------------------------------------------
+
+1. Hero Section
+   - Large bold heading
+   - Neon green accent underline animation
+   - Buttons:
+       Live Demo (neon green glow)
+       GitHub (outlined neon green)
+
+2. Executive Summary
+   - Clean card layout
+   - AOV / Attach Rate / CTR highlighted in neon green badges
+
+3. System Architecture
+   Animated horizontal flow:
+   Cart → Retrieval → ONNX Ranking → Hybrid Scoring → Response → Telemetry
+
+   Each step in glowing bordered cards.
+
+4. AI Innovation Section
+   - LambdaRank explanation
+   - ONNX deployment
+   - Sequential cart logic
+   - Voice AI (LLM powered)
+   - Comparison table:
+       Rule-Based (gray)
+       ML-Powered (neon green highlights)
+
+5. Performance & Scale
+   - Latency breakdown bars (green glow)
+   - DB indexing explanation
+   - Two-stage retrieval visual
+
+6. Business Impact
+   Grid layout with:
+   - Attach Rate ↑
+   - AOV ↑
+   - CTR ↑
+   - Revenue Lift ↑
+   Use animated counters in neon green.
+
+7. Tech Stack
+   Display all tools with glowing outline cards:
+   - Node.js
+   - Express
+   - React
+   - Tailwind CSS
+   - LightGBM
+   - ONNX Runtime
+   - Drizzle ORM
+   - PostgreSQL
+   - Groq Llama 3.3 70B
+   - Cloudflare Pages
+   - Render
+   - LRU Cache
+   - MD5 A/B Testing
+
+8. Final Verdict Section
+   Large centered text:
+   "Early Production → Enterprise Ready"
+   With neon green glow underline.
+
+------------------------------------------------------------
+ANIMATION RULES
+------------------------------------------------------------
+
+- Smooth scroll reveal
+- Fade-up animation
+- Hover glow intensifies
+- Subtle animated background particles (green dots)
+- No over-animation
+- Professional AI system feel
+
+Make it production-ready and deployable.
